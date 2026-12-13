@@ -39,6 +39,9 @@ Everything past playback and catalog is a module you install from inside the app
 
 </div>
 
+> **[项目演变与接手指南](docs/PROJECT_HISTORY.md)** · 网页播放器、媒体库体验与 Windows 原生服务不在同一条开发线上。维护前先看下面的分支选择。
+
+
 ## Features
 
 <table>
